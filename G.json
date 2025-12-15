@@ -1,0 +1,11 @@
+{
+"classes": [
+{"course": "gym", "block": "A1", "time": "8:20-9:31", "room": "q2"},
+  { "course": "applied art 2", "block": "A2", "time": "9:33–10:43", "room": "a102" },
+    { "course": "creative foods", "block": "A3", "time": "10:45–11:55", "room": "b105" },
+{ "course": "graphic design & photography", "block": "A4", "time": "12:37–1:48", "room": "b10b" },
+    { "course": "quantitative reasoning", "block": "A5", "time": "2:00–3:00", "room": "d205" }
+]    
+ 
+
+}
